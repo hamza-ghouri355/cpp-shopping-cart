@@ -1,0 +1,5 @@
+apple 2 100
+banana 1 50
+milk 1 200
+orange 0 120
+bread 5 80
